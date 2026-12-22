@@ -1,0 +1,5 @@
+body{font:16px/1.5 system-ui,sans-serif;max-width:44rem;margin:auto;padding:1rem;color:#18222d;background:#fff}
+h1{border-bottom:4px solid #1d5c8f}label{display:block;margin:.5rem 0}
+input:not([type=hidden]),textarea{display:block;width:100%;box-sizing:border-box;padding:.5rem;font:inherit}
+button{padding:.4rem .9rem;margin:.2rem;cursor:pointer}article{border-bottom:1px solid #ccd;padding:.5rem 0}
+[role=alert]{color:#a11}
